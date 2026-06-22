@@ -8,6 +8,8 @@ Incluye ejecución automatizada, reportes HTML, logging y captura de evidencia e
 
 ---
 
+![CI Status](https://github.com/leoroan/proyecto-final-automation-testing-Leandro-Maselli/actions/workflows/ci.yml/badge.svg) 
+
 ## 🧪 Tecnologías utilizadas
 
 - Python
